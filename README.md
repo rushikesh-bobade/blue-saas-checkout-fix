@@ -28,5 +28,6 @@ Use only the supplied fictional test contacts in `TEST_CONTACTS.txt`:
 - **Simulated 503 retry flow:** `Avery Rao` | `retry@example.test` | `Cedar Studio` | consent checked
 
 ## Verification Status
-- **Chromium `147.0.7727.15` (Playwright `1.59.0`):** All 12 test cases (`T01`–`T12`) passed across `320x568`, `390x844`, `768x1024`, and `1440x900` viewports.
-- **Outstanding Manual Tests:** Mozilla Firefox (`161.0` mobile/desktop) and Apple Safari (iOS/macOS) were not executed in the headless sandbox environment.
+- **Chromium `147.0.7727.15` (Playwright `1.59.0`):** `T01`–`T12` passed across `320x568`, `390x844`, `768x1024`, and `1440x900` viewports.
+- **Mozilla Firefox `161.0`:** Verified via automated Marionette (`500px` Windows minimum inner window width under `<= 640px` mobile breakpoint, `768x1024`, `1440x900`) and manual testing in desktop + Responsive Design Mode (`390x844`).
+- **Outstanding / Untested:** Apple Safari (iOS / macOS — no Apple device or authorized cloud browser service available) and Microsoft Edge (optional, not tested).
