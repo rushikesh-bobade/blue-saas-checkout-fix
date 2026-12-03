@@ -1,0 +1,3 @@
+Valid: Avery Rao | avery@example.test | Cedar Studio | consent checked
+Service error: Avery Rao | retry@example.test | Cedar Studio | consent checked
+Invalid: use malformed email or omit a mandatory field.

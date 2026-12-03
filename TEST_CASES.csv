@@ -1,0 +1,13 @@
+ID,Viewport,Action,Expected
+T01,390x844,Fresh load,No uncaught console errors
+T02,390x844,"Valid contact, consent, tap submit","One POST, visible confirmation reference"
+T03,1440x900,"Valid contact, consent, click submit","One POST, visible confirmation reference"
+T04,390x844,Leave name blank,Native validation; no POST
+T05,390x844,Invalid email,Native validation; no POST
+T06,1440x900,Consent unchecked,No POST
+T07,390x844,Use retry@example.test,"Visible service error, can retry"
+T08,390x844,Rapid double tap with network throttling,At most one in-flight POST
+T09,1440x900,Submit using Enter,"One POST, visible confirmation"
+T10,390 to 1440 and back,"Resize without reload, then submit",Working submission after resize
+T11,320/390/768/1440,Inspect layout and tab focus,No horizontal overflow; controls readable
+T12,390x844,After successful submission,No debug logs; no uncaught errors
